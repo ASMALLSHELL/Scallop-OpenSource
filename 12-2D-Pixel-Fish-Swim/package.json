@@ -1,0 +1,10 @@
+{
+  "name": "com.unity2dgems.pixel-fish-swim",
+  "version": "1.0.0",
+  "displayName": "Unity2D Gems - 2D Pixel Fish Fluid Swimming & Spine Wave",
+  "description": "Single-DrawCall deterministic 2D pixel fish silhouette swimming system with burst-and-coast hydrodynamics, 5-ray shore-avoiding steering, 360-degree flip-free top-down blending, traveling carangiform/anguilliform spine waves, and shallow-bed cast shadows for Unity 2D / URP 2D.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "14.0.0"
+  }
+}
