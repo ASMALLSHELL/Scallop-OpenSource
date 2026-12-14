@@ -1,0 +1,16 @@
+{
+  "name": "Unity2DGems.ShadowOcclusion25D.Demo",
+  "rootNamespace": "Unity2DGems.ShadowOcclusion25D",
+  "references": [
+    "Unity2DGems.ShadowOcclusion25D"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

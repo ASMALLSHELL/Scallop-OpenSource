@@ -1,0 +1,10 @@
+{
+  "name": "com.unity2dgems.shadow-occlusion-25d",
+  "version": "1.0.0",
+  "displayName": "Unity2D Gems - 2.5D Occlusion, Contact & Character Shadows",
+  "description": "Zero-Light2D 2.5D height-map occlusion (BlendOp Max), pixel-stepped batched contact shadows, and orthogonal sprite-projected character ground shadows that fade cleanly inside building shade.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "14.0.0"
+  }
+}
