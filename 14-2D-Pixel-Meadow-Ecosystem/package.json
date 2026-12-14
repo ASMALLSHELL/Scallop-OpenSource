@@ -1,0 +1,11 @@
+{
+  "name": "com.unity2dgems.pixel-meadow-ecosystem",
+  "version": "1.0.0",
+  "displayName": "Unity2D Gems - 2D Pixel Meadow Ecosystem",
+  "description": "4-generation pixel meadow pipeline for Unity 2D / URP 2D: 2px north/south dual-grid bevel relief, blue-channel fertility warm shift preserving highlights, 16x16 chunked zero-save rooted grass & wildflowers with auto-yielding under floors, vertex-alpha 1..128 shared wind bending, and day/night butterfly-firefly wildlife.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "14.0.0",
+    "com.unity.modules.tilemap": "1.0.0"
+  }
+}

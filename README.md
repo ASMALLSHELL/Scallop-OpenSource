@@ -25,6 +25,7 @@
 | **[11-2D-Pixel-Tree-Wind](./11-2D-Pixel-Tree-Wind)** | 像素树风场分带撕裂、整像素突跳、摆大被网格切平、挂果悬空与落叶无受光 | ~95 行 `PixelTreeWind.hlsl`：底部 25% 锁根 + `h²` 连续弯曲 + 跨树行进阵风、`±4px` 顶点外扩防切边、果簇同源偏移 + 零 `Update` GPU 阻尼采摘震动、动态宏法线受光飘叶 |
 | **[12-2D-Pixel-Fish-Swim](./12-2D-Pixel-Fish-Swim)** | 2D 水下鱼影左右拉锯机械感强、转向穿过南北翻转穿帮、无摆尾弹性且多 DrawCall | 单 DrawCall 2D 流体脊柱波系统：5 大生物学原型（巡航/冲刺/慢游/鳗鱼/滑翔）、爆发-滑行-悬停推进、5 射线避岸与同屏避让、360° 无翻转俯视对称融合、HLSL 脊柱行进 S 波 + 转向 C 弯 + 浅滩水底投影 |
 | **[13-2.5D-CharacterShadow-And-Occlusion](./13-2.5D-CharacterShadow-And-Occlusion)** | 零 `Light2D` 建筑影子盖错屋顶、主角移动像贴纸片、阴天地面物体发飘 | GPU `BlendOp Max` 2.5D `RHalf` 高度遮挡缓冲 + 4-Tap PCF、正交基底实时压扁角色影（走入建筑遮挡自动隐去）、16×16 分块 `1/16` 像素级接地接触阴影 |
+| **[14-2D-Pixel-Meadow-Ecosystem](./14-2D-Pixel-Meadow-Ecosystem)** | 像素草地拼接发飘生硬、单调大绿块、草刺穿石板、静态不随风或夜晚无生气 | 四代演进完整管线：双网格南沿 `2px` 压暗、蓝通道枯荣偏色保高光、`16×16` 分块退让草花、`Alpha 1..128` 根部同频微风与昼夜蝴蝶萤火虫 |
 
 ---
 
@@ -32,7 +33,7 @@
 
 ### 方式一：直接拷贝所需文件夹（最简单）
 每个编号目录都是独立命名空间（`Unity2DGems.*`）：
-1. 如果你只需要单个独立模块（如 `05-2D-Rain-And-Puddles`、`06-URP2D-TiltShift-DoF`、`07-PixelCamera-SmoothPan`、`08-Chunked-DirtyRect-Tracker`、`09-URP2D-WorldAtmosphere`、`10-Procedural-2D-World-Gen`、`11-2D-Pixel-Tree-Wind`、`12-2D-Pixel-Fish-Swim`、`13-2.5D-CharacterShadow-And-Occlusion`），直接把该文件夹拖进你的 Unity `Assets/` 目录即可编译。
+1. 如果你只需要单个独立模块（如 `05-2D-Rain-And-Puddles`、`06-URP2D-TiltShift-DoF`、`07-PixelCamera-SmoothPan`、`08-Chunked-DirtyRect-Tracker`、`09-URP2D-WorldAtmosphere`、`10-Procedural-2D-World-Gen`、`11-2D-Pixel-Tree-Wind`、`12-2D-Pixel-Fish-Swim`、`13-2.5D-CharacterShadow-And-Occlusion`、`14-2D-Pixel-Meadow-Ecosystem`），直接把该文件夹拖进你的 Unity `Assets/` 目录即可编译。
 2. 如果使用 `01-DualGrid-Tilemap` 或 `02-Floor-Transitions-And-Normal`，同时拖入 `00-Common-Abstractions` 即可。
 
 ### 方式二：Unity Package Manager (UPM) 按子目录安装
@@ -44,6 +45,7 @@ https://github.com/ASMALLSHELL/Scallop-OpenSource.git?path=/10-Procedural-2D-Wor
 https://github.com/ASMALLSHELL/Scallop-OpenSource.git?path=/11-2D-Pixel-Tree-Wind
 https://github.com/ASMALLSHELL/Scallop-OpenSource.git?path=/12-2D-Pixel-Fish-Swim
 https://github.com/ASMALLSHELL/Scallop-OpenSource.git?path=/13-2.5D-CharacterShadow-And-Occlusion
+https://github.com/ASMALLSHELL/Scallop-OpenSource.git?path=/14-2D-Pixel-Meadow-Ecosystem
 ```
 
 ---
