@@ -1,0 +1,8 @@
+{
+  "name": "com.unity2dgems.safe-binary-save",
+  "version": "1.0.0",
+  "displayName": "Unity2D Gems - Safe Binary Save System",
+  "description": "Zero-dependency tamper-proof binary save architecture: 44-byte Magic+Version+Len+SHA256 envelope, pre-allocation OOM budget, atomic Write->Flush->ReadBack->File.Replace with non-corrupting .bak auto-recovery, and zero-freeze background snapshot saving.",
+  "unity": "2022.3",
+  "dependencies": {}
+}
